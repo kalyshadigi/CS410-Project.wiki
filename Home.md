@@ -5,7 +5,9 @@ We can add things here like roadmaps, the UML tables, and whatever other milesto
 ***
 
 ### **Table of Contents**
-
-| Page 1: UML Tables|
+| 📑  |
 |----|
+| Page 1: Source Links|
+| Page 2: Class Tables|
+
 
